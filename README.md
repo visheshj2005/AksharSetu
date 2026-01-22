@@ -79,29 +79,3 @@ Aligned with the vision of **Mission Bhashini**, AksharSetu focuses on convertin
 pip install opencv-python pytesseract indic-nlp-library numpy pandas pillow
 
 ---
-
-## License
-The resources in this repository are released under the Creative Commons Attribution 4.0 International License (CC-BY 4.0). This license allows for sharing and adaptation of the material, provided appropriate credit is given.
-
-
-
-Shield: [![CC BY 4.0][cc-by-shield]][cc-by]
-
-This work is licensed under a
-[Creative Commons Attribution 4.0 International License][cc-by].
-
-[cc-by]: http://creativecommons.org/licenses/by/4.0/
-[cc-by-image]: https://i.creativecommons.org/l/by/4.0/88x31.png
-[cc-by-shield]: https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg
-
-[![CC BY 4.0][cc-by-image]][cc-by]
-
-
----
-
-
-
-
-## Contributions
-
-We welcome contributions to this repository. Feel free to raise issues or submit pull requests.
